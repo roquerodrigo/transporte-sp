@@ -5131,21 +5131,21 @@
           },
           {
             "value": {
-              "lat": -23.5213,
-              "lon": -46.6893
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "30 m de distância"
-          },
-          {
-            "value": {
               "lat": -23.52074,
               "lon": -46.68835
             },
             "source": "wikidata",
             "confidence": "C",
             "note": "105 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.5213,
+              "lon": -46.6893
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "30 m de distância"
           },
           {
             "value": {
@@ -5197,12 +5197,12 @@
         "alternatives": []
       },
       "opened": {
-        "value": "1867-02-16",
+        "value": "2026-07-02",
         "source": "wikidata",
         "confidence": "C",
         "alternatives": [
           {
-            "value": "2026-07-02",
+            "value": "1867-02-16",
             "source": "wikidata",
             "confidence": "C",
             "note": null

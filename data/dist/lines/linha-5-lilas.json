@@ -1961,21 +1961,21 @@
           },
           {
             "value": {
-              "lat": -23.5825036,
-              "lon": -46.5965849
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "7 m de distância"
-          },
-          {
-            "value": {
               "lat": -23.582592,
               "lon": -46.596944
             },
             "source": "wikidata",
             "confidence": "C",
             "note": "32 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.5825036,
+              "lon": -46.5965849
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "7 m de distância"
           },
           {
             "value": {
@@ -3287,21 +3287,21 @@
           },
           {
             "value": {
-              "lat": -23.6556547,
-              "lon": -46.7209734
+              "lat": -23.6557205,
+              "lon": -46.7210106
             },
             "source": "osm",
             "confidence": "C",
-            "note": "11 m de distância"
+            "note": "8 m de distância"
           },
           {
             "value": {
-              "lat": -23.6562303,
-              "lon": -46.7191156
+              "lat": -23.6563899,
+              "lon": -46.7189773
             },
             "source": "osm",
             "confidence": "C",
-            "note": "193 m de distância"
+            "note": "212 m de distância"
           },
           {
             "value": {
@@ -3364,8 +3364,8 @@
       },
       "address": null,
       "external_ids": {
-        "wikidata": "Q5244808",
-        "osm": "node/4143583173",
+        "wikidata": "Q111926727",
+        "osm": "way/1396243234",
         "gtfs_stop_id": "18906",
         "gtfs_route_id": null,
         "geosampa_id": "67",
@@ -3398,12 +3398,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.6439301,
-              "lon": -46.7339828
+              "lat": -23.6439174,
+              "lon": -46.7341042
             },
             "source": "osm",
             "confidence": "C",
-            "note": "12 m de distância"
+            "note": "5 m de distância"
           },
           {
             "value": {
@@ -3450,7 +3450,7 @@
       "address": null,
       "external_ids": {
         "wikidata": "Q5563882",
-        "osm": "node/5368610130",
+        "osm": "way/327764346",
         "gtfs_stop_id": "19042",
         "gtfs_route_id": null,
         "geosampa_id": "66",

@@ -1,0 +1,9 @@
+{
+  "gtfs.zip": {
+    "bytes": 14346520,
+    "fetched_at": "2026-11-30T17:29:17+00:00",
+    "licence": "public-record (Lei 12.527/2011)",
+    "sha256": "7bf8a0d827c912a81412f873f478e62559b15fde09bb445ee5e089afeb49322f",
+    "url": "https://www.sptrans.com.br/umbraco/Surface/PerfilDesenvolvedor/BaixarGTFS"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "stations.json": {
+    "bytes": 2285783,
+    "fetched_at": "2026-11-30T17:30:50+00:00",
+    "licence": "CC0-1.0",
+    "sha256": "7f70728ed16996dcc049aae3b06e4af6178b06930f587522362863257da4a054",
+    "url": "https://query.wikidata.org/sparql"
+  }
+}

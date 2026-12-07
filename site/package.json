@@ -14,9 +14,9 @@
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/starlight": "^0.43.2",
-    "astro": "^7.4.13",
-    "maplibre-gl": "^6.19.0",
-    "sharp": "^0.35.5",
+    "astro": "^7.4.14",
+    "maplibre-gl": "^6.20.0",
+    "sharp": "^0.35.6",
     "starlight-theme-black": "^0.7.2",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.2.0"

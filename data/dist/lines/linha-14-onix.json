@@ -2227,8 +2227,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.61475302,
-          "lon": -46.50142723
+          "lat": -23.61468366,
+          "lon": -46.50087011
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2240,7 +2240,7 @@
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "23 m de distância"
+            "note": "35 m de distância"
           },
           {
             "value": {
@@ -2249,7 +2249,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "61 m de distância"
+            "note": "5 m de distância"
           },
           {
             "value": {
@@ -2258,7 +2258,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "60 m de distância"
+            "note": "4 m de distância"
           },
           {
             "value": {
@@ -2267,7 +2267,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "61 m de distância"
+            "note": "4 m de distância"
           }
         ]
       },

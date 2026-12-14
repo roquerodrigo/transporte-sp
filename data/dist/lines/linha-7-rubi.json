@@ -4811,21 +4811,21 @@
           },
           {
             "value": {
-              "lat": -23.52074,
-              "lon": -46.68835
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "105 m de distância"
-          },
-          {
-            "value": {
               "lat": -23.5213,
               "lon": -46.6893
             },
             "source": "wikidata",
             "confidence": "C",
             "note": "30 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.52074,
+              "lon": -46.68835
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "105 m de distância"
           },
           {
             "value": {
@@ -4877,12 +4877,12 @@
         "alternatives": []
       },
       "opened": {
-        "value": "2026-07-02",
+        "value": "1867-02-16",
         "source": "wikidata",
         "confidence": "C",
         "alternatives": [
           {
-            "value": "1867-02-16",
+            "value": "2026-07-02",
             "source": "wikidata",
             "confidence": "C",
             "note": null
@@ -5698,12 +5698,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.1947417,
-              "lon": -46.8724229
+              "lat": -23.1952692,
+              "lon": -46.8723277
             },
             "source": "osm",
             "confidence": "C",
-            "note": "50 m de distância"
+            "note": "11 m de distância"
           },
           {
             "value": {
@@ -5750,7 +5750,7 @@
       "address": null,
       "external_ids": {
         "wikidata": "Q2919494",
-        "osm": "node/6489284122",
+        "osm": "way/481130659",
         "gtfs_stop_id": "18975",
         "gtfs_route_id": null,
         "geosampa_id": "3027",

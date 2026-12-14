@@ -55,8 +55,8 @@
     "stations": [
       "dutra",
       "ponte-grande",
-      "paulo-freire",
-      "tiquatira",
+      "fernao-dias",
+      "gabriela-mistral",
       "penha-de-franca",
       "penha-lojas-besni",
       "aricanduva",
@@ -1032,56 +1032,6 @@
         ],
         [
           [
-            -46.70149718,
-            -23.54074561
-          ],
-          [
-            -46.70119584,
-            -23.54077406
-          ],
-          [
-            -46.69999596,
-            -23.54080904
-          ],
-          [
-            -46.69935696,
-            -23.54083908
-          ],
-          [
-            -46.69902396,
-            -23.54087604
-          ],
-          [
-            -46.69835688,
-            -23.54102703
-          ],
-          [
-            -46.69805484,
-            -23.54114205
-          ],
-          [
-            -46.69760808,
-            -23.54136499
-          ],
-          [
-            -46.69522596,
-            -23.54292095
-          ],
-          [
-            -46.69464384,
-            -23.54337705
-          ],
-          [
-            -46.69329888,
-            -23.54471797
-          ],
-          [
-            -46.69085484,
-            -23.54639071
-          ]
-        ],
-        [
-          [
             -46.542825,
             -23.53317848
           ],
@@ -1221,6 +1171,56 @@
             -46.58187204,
             -23.58426176
           ]
+        ],
+        [
+          [
+            -46.70149718,
+            -23.54074561
+          ],
+          [
+            -46.70119584,
+            -23.54077406
+          ],
+          [
+            -46.69999596,
+            -23.54080904
+          ],
+          [
+            -46.69935696,
+            -23.54083908
+          ],
+          [
+            -46.69902396,
+            -23.54087604
+          ],
+          [
+            -46.69835688,
+            -23.54102703
+          ],
+          [
+            -46.69805484,
+            -23.54114205
+          ],
+          [
+            -46.69760808,
+            -23.54136499
+          ],
+          [
+            -46.69522596,
+            -23.54292095
+          ],
+          [
+            -46.69464384,
+            -23.54337705
+          ],
+          [
+            -46.69329888,
+            -23.54471797
+          ],
+          [
+            -46.69085484,
+            -23.54639071
+          ]
         ]
       ],
       "source": "geosampa",
@@ -1293,7 +1293,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1541",
+        "geosampa_id": "1526",
         "metro_code": null
       },
       "is_interchange": true,
@@ -1337,7 +1337,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1540",
+        "geosampa_id": "1525",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1346,10 +1346,10 @@
       ]
     },
     {
-      "id": "paulo-freire",
-      "slug": "paulo-freire",
+      "id": "fernao-dias",
+      "slug": "fernao-dias",
       "name": {
-        "value": "Paulo Freire",
+        "value": "Fernao Dias",
         "source": "geosampa",
         "confidence": "A",
         "alternatives": []
@@ -1381,7 +1381,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1539",
+        "geosampa_id": "1607",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1390,20 +1390,13 @@
       ]
     },
     {
-      "id": "tiquatira",
-      "slug": "tiquatira",
+      "id": "gabriela-mistral",
+      "slug": "gabriela-mistral",
       "name": {
-        "value": "Tiquatira",
+        "value": "Gabriela Mistral",
         "source": "geosampa",
         "confidence": "A",
-        "alternatives": [
-          {
-            "value": "GABRIELA MISTRAL",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "alternatives": []
       },
       "coordinates": {
         "value": {
@@ -1453,7 +1446,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1538",
+        "geosampa_id": "1606",
         "metro_code": null
       },
       "is_interchange": true,
@@ -1497,7 +1490,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1537",
+        "geosampa_id": "1524",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1670,7 +1663,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1519",
+        "geosampa_id": "1506",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1725,7 +1718,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1518",
+        "geosampa_id": "1505",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1780,7 +1773,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1517",
+        "geosampa_id": "1504",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1835,7 +1828,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1516",
+        "geosampa_id": "1503",
         "metro_code": null
       },
       "is_interchange": false,
@@ -1900,7 +1893,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1515",
+        "geosampa_id": "1502",
         "metro_code": null
       },
       "is_interchange": true,
@@ -1955,7 +1948,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1514",
+        "geosampa_id": "1501",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2010,7 +2003,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1513",
+        "geosampa_id": "1605",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2051,12 +2044,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.58474956,
-              "lon": -46.58378796
+              "lat": -23.58461334,
+              "lon": -46.58347979
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "197 m de distância"
+            "note": "164 m de distância"
           },
           {
             "value": {
@@ -2113,14 +2106,7 @@
         "value": "operational",
         "source": "geosampa",
         "confidence": "A",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "alternatives": []
       },
       "code": {
         "value": "VPT",
@@ -3526,7 +3512,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1536",
+        "geosampa_id": "1523",
         "metro_code": null
       },
       "is_interchange": true,

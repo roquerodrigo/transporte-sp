@@ -111,6 +111,16 @@
   },
   {
     "entity": "station",
+    "entity_id": "cerealista",
+    "fieldname": "identidade",
+    "chosen": "CEREALISTA",
+    "chosen_source": "pipeline",
+    "rejected": "PARI",
+    "rejected_source": "pipeline",
+    "detail": "nomes diferentes a 194 m: tratados como a mesma estação, porque as camadas de planejamento nomeiam uma baldeação por linha"
+  },
+  {
+    "entity": "station",
     "entity_id": "chacara-do-joquei",
     "fieldname": "identidade",
     "chosen": "CHÁCARA DO JÓQUEI",
@@ -127,7 +137,7 @@
     "chosen_source": "pipeline",
     "rejected": "E.T. Água Espraiada",
     "rejected_source": "pipeline",
-    "detail": "nomes diferentes a 75 m: tratados como a mesma estação, porque as camadas de planejamento nomeiam uma baldeação por linha"
+    "detail": "nomes diferentes a 43 m: tratados como a mesma estação, porque as camadas de planejamento nomeiam uma baldeação por linha"
   },
   {
     "entity": "station",
@@ -414,16 +424,6 @@
     "rejected": "Rodoviária de Santos",
     "rejected_source": "pipeline",
     "detail": "nomes diferentes a 54 m: tratados como a mesma estação, porque as camadas de planejamento nomeiam uma baldeação por linha"
-  },
-  {
-    "entity": "station",
-    "entity_id": "tiquatira",
-    "fieldname": "identidade",
-    "chosen": "TIQUATIRA",
-    "chosen_source": "pipeline",
-    "rejected": "GABRIELA MISTRAL",
-    "rejected_source": "pipeline",
-    "detail": "nomes diferentes a 187 m: tratados como a mesma estação, porque as camadas de planejamento nomeiam uma baldeação por linha"
   },
   {
     "entity": "station",

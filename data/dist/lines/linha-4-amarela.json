@@ -1394,7 +1394,7 @@
         "osm": "way/555252628",
         "gtfs_stop_id": "4406630",
         "gtfs_route_id": null,
-        "geosampa_id": "86",
+        "geosampa_id": "80",
         "metro_code": "HIG"
       },
       "is_interchange": true,
@@ -1479,7 +1479,7 @@
         "osm": "way/817292043",
         "gtfs_stop_id": "2600672",
         "gtfs_route_id": null,
-        "geosampa_id": "81",
+        "geosampa_id": "75",
         "metro_code": "PTA"
       },
       "is_interchange": false,
@@ -1581,7 +1581,7 @@
         "osm": "way/651946183",
         "gtfs_stop_id": "4406631",
         "gtfs_route_id": null,
-        "geosampa_id": "87",
+        "geosampa_id": "81",
         "metro_code": "FRE"
       },
       "is_interchange": true,
@@ -1683,7 +1683,7 @@
         "osm": "way/312911288",
         "gtfs_stop_id": "6311368",
         "gtfs_route_id": null,
-        "geosampa_id": "85",
+        "geosampa_id": "79",
         "metro_code": "FRA"
       },
       "is_interchange": true,
@@ -1792,7 +1792,7 @@
         "osm": "way/683908721",
         "gtfs_stop_id": "6311285",
         "gtfs_route_id": null,
-        "geosampa_id": "82",
+        "geosampa_id": "76",
         "metro_code": "FAL"
       },
       "is_interchange": true,
@@ -1933,7 +1933,7 @@
         "osm": "node/4143229056",
         "gtfs_stop_id": "18966",
         "gtfs_route_id": null,
-        "geosampa_id": "83",
+        "geosampa_id": "77",
         "metro_code": "PIN"
       },
       "is_interchange": true,
@@ -2018,7 +2018,7 @@
         "osm": "node/5368617428",
         "gtfs_stop_id": "1211339",
         "gtfs_route_id": null,
-        "geosampa_id": "84",
+        "geosampa_id": "78",
         "metro_code": "BUT"
       },
       "is_interchange": false,
@@ -2120,7 +2120,7 @@
         "osm": "node/5942913082",
         "gtfs_stop_id": "1211401",
         "gtfs_route_id": null,
-        "geosampa_id": "88",
+        "geosampa_id": "82",
         "metro_code": "MBI"
       },
       "is_interchange": true,
@@ -2234,7 +2234,7 @@
         "osm": "node/9346910951",
         "gtfs_stop_id": "9607525",
         "gtfs_route_id": null,
-        "geosampa_id": "94",
+        "geosampa_id": "84",
         "metro_code": "VSO"
       },
       "is_interchange": false,
@@ -2298,7 +2298,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1543",
+        "geosampa_id": "1528",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2353,7 +2353,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1544",
+        "geosampa_id": "1529",
         "metro_code": null
       },
       "is_interchange": false,

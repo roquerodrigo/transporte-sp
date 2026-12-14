@@ -70,100 +70,6 @@
       "value": [
         [
           [
-            -46.67691905,
-            -23.54433813
-          ],
-          [
-            -46.67701391,
-            -23.54536829
-          ],
-          [
-            -46.67703712,
-            -23.54577537
-          ],
-          [
-            -46.6770319,
-            -23.54618299
-          ],
-          [
-            -46.67699825,
-            -23.54658946
-          ],
-          [
-            -46.67628222,
-            -23.55265871
-          ],
-          [
-            -46.67626717,
-            -23.55284634
-          ],
-          [
-            -46.6762662,
-            -23.55303449
-          ],
-          [
-            -46.67627932,
-            -23.55322225
-          ],
-          [
-            -46.67630646,
-            -23.55340873
-          ],
-          [
-            -46.6763475,
-            -23.55359303
-          ],
-          [
-            -46.67640224,
-            -23.55377429
-          ],
-          [
-            -46.67647042,
-            -23.55395163
-          ],
-          [
-            -46.67655171,
-            -23.55412421
-          ],
-          [
-            -46.67664573,
-            -23.5542912
-          ],
-          [
-            -46.67675202,
-            -23.55445182
-          ],
-          [
-            -46.67687009,
-            -23.55460529
-          ],
-          [
-            -46.67699936,
-            -23.55475088
-          ],
-          [
-            -46.67713923,
-            -23.5548879
-          ],
-          [
-            -46.67728902,
-            -23.5550157
-          ],
-          [
-            -46.67744802,
-            -23.55513366
-          ],
-          [
-            -46.67761547,
-            -23.55524123
-          ],
-          [
-            -46.6858865,
-            -23.56017169
-          ]
-        ],
-        [
-          [
             -46.6858865,
             -23.56017169
           ],
@@ -1915,6 +1821,100 @@
             -46.9307079,
             -23.60590376
           ]
+        ],
+        [
+          [
+            -46.67691905,
+            -23.54433813
+          ],
+          [
+            -46.67701391,
+            -23.54536829
+          ],
+          [
+            -46.67703712,
+            -23.54577537
+          ],
+          [
+            -46.6770319,
+            -23.54618299
+          ],
+          [
+            -46.67699825,
+            -23.54658946
+          ],
+          [
+            -46.67628222,
+            -23.55265871
+          ],
+          [
+            -46.67626717,
+            -23.55284634
+          ],
+          [
+            -46.6762662,
+            -23.55303449
+          ],
+          [
+            -46.67627932,
+            -23.55322225
+          ],
+          [
+            -46.67630646,
+            -23.55340873
+          ],
+          [
+            -46.6763475,
+            -23.55359303
+          ],
+          [
+            -46.67640224,
+            -23.55377429
+          ],
+          [
+            -46.67647042,
+            -23.55395163
+          ],
+          [
+            -46.67655171,
+            -23.55412421
+          ],
+          [
+            -46.67664573,
+            -23.5542912
+          ],
+          [
+            -46.67675202,
+            -23.55445182
+          ],
+          [
+            -46.67687009,
+            -23.55460529
+          ],
+          [
+            -46.67699936,
+            -23.55475088
+          ],
+          [
+            -46.67713923,
+            -23.5548879
+          ],
+          [
+            -46.67728902,
+            -23.5550157
+          ],
+          [
+            -46.67744802,
+            -23.55513366
+          ],
+          [
+            -46.67761547,
+            -23.55524123
+          ],
+          [
+            -46.6858865,
+            -23.56017169
+          ]
         ]
       ],
       "source": "geosampa",
@@ -2117,7 +2117,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1583",
+        "geosampa_id": "1548",
         "metro_code": null
       },
       "is_interchange": true,
@@ -2223,7 +2223,7 @@
         "osm": "way/683908721",
         "gtfs_stop_id": "6311285",
         "gtfs_route_id": null,
-        "geosampa_id": "82",
+        "geosampa_id": "76",
         "metro_code": "FAL"
       },
       "is_interchange": true,
@@ -2372,7 +2372,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1639",
+        "geosampa_id": "1601",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2416,7 +2416,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1636",
+        "geosampa_id": "1598",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2460,7 +2460,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1627",
+        "geosampa_id": "1589",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2504,7 +2504,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1631",
+        "geosampa_id": "1593",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2548,7 +2548,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1630",
+        "geosampa_id": "1592",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2592,7 +2592,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1626",
+        "geosampa_id": "1588",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2636,7 +2636,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1637",
+        "geosampa_id": "1599",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2680,7 +2680,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1638",
+        "geosampa_id": "1600",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2724,7 +2724,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1625",
+        "geosampa_id": "1587",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2768,7 +2768,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1624",
+        "geosampa_id": "1586",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2812,7 +2812,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1635",
+        "geosampa_id": "1597",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2856,7 +2856,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1633",
+        "geosampa_id": "1595",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2900,7 +2900,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1634",
+        "geosampa_id": "1596",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2944,7 +2944,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1628",
+        "geosampa_id": "1590",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2988,7 +2988,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1632",
+        "geosampa_id": "1594",
         "metro_code": null
       },
       "is_interchange": false,

@@ -29,10 +29,10 @@
       "alternatives": []
     },
     "stations": [
-      "estacao-gru-cptm",
-      "estacao-tps1",
-      "estacao-tps2",
-      "estacao-tps3"
+      "integracao-cptm",
+      "terminal-1",
+      "terminal-2",
+      "terminal-3"
     ],
     "station_order": {
       "value": "osm",
@@ -475,10 +475,10 @@
   },
   "stations": [
     {
-      "id": "estacao-gru-cptm",
-      "slug": "estacao-gru-cptm",
+      "id": "integracao-cptm",
+      "slug": "integracao-cptm",
       "name": {
-        "value": "Estação GRU CPTM",
+        "value": "Integração CPTM",
         "source": "osm",
         "confidence": "C",
         "alternatives": []
@@ -519,10 +519,10 @@
       ]
     },
     {
-      "id": "estacao-tps1",
-      "slug": "estacao-tps1",
+      "id": "terminal-1",
+      "slug": "terminal-1",
       "name": {
-        "value": "Estação TPS1",
+        "value": "Terminal 1",
         "source": "osm",
         "confidence": "C",
         "alternatives": []
@@ -563,10 +563,10 @@
       ]
     },
     {
-      "id": "estacao-tps2",
-      "slug": "estacao-tps2",
+      "id": "terminal-2",
+      "slug": "terminal-2",
       "name": {
-        "value": "Estação TPS2",
+        "value": "Terminal 2",
         "source": "osm",
         "confidence": "C",
         "alternatives": []
@@ -607,10 +607,10 @@
       ]
     },
     {
-      "id": "estacao-tps3",
-      "slug": "estacao-tps3",
+      "id": "terminal-3",
+      "slug": "terminal-3",
       "name": {
-        "value": "Estação TPS3",
+        "value": "Terminal 3",
         "source": "osm",
         "confidence": "C",
         "alternatives": []

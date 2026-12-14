@@ -1378,12 +1378,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.64765489,
+              "lat": -23.64764681,
               "lon": -46.6408314
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "131 m de distância"
+            "note": "130 m de distância"
           },
           {
             "value": {

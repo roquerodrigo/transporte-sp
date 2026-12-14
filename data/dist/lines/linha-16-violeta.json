@@ -26,7 +26,12 @@
       "confidence": "A",
       "alternatives": []
     },
-    "operator": null,
+    "operator": {
+      "value": "METRO",
+      "source": "geosampa",
+      "confidence": "A",
+      "alternatives": []
+    },
     "status": {
       "value": "planned",
       "source": "geosampa",
@@ -18539,7 +18544,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1583",
+        "geosampa_id": "1548",
         "metro_code": null
       },
       "is_interchange": true,
@@ -18638,7 +18643,7 @@
         "osm": "way/651946183",
         "gtfs_stop_id": "4406631",
         "gtfs_route_id": null,
-        "geosampa_id": "87",
+        "geosampa_id": "81",
         "metro_code": "FRE"
       },
       "is_interchange": true,
@@ -18685,7 +18690,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1621",
+        "geosampa_id": "1583",
         "metro_code": null
       },
       "is_interchange": false,
@@ -18729,7 +18734,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1622",
+        "geosampa_id": "1584",
         "metro_code": null
       },
       "is_interchange": false,
@@ -18773,7 +18778,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1616",
+        "geosampa_id": "1578",
         "metro_code": null
       },
       "is_interchange": false,
@@ -18817,7 +18822,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1623",
+        "geosampa_id": "1585",
         "metro_code": null
       },
       "is_interchange": false,
@@ -18987,7 +18992,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1618",
+        "geosampa_id": "1580",
         "metro_code": null
       },
       "is_interchange": false,
@@ -19049,7 +19054,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1617",
+        "geosampa_id": "1579",
         "metro_code": null
       },
       "is_interchange": true,
@@ -19121,7 +19126,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1607",
+        "geosampa_id": "1569",
         "metro_code": null
       },
       "is_interchange": true,
@@ -19165,7 +19170,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1619",
+        "geosampa_id": "1581",
         "metro_code": null
       },
       "is_interchange": false,
@@ -19209,7 +19214,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1613",
+        "geosampa_id": "1575",
         "metro_code": null
       },
       "is_interchange": false,
@@ -19253,7 +19258,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1611",
+        "geosampa_id": "1573",
         "metro_code": null
       },
       "is_interchange": false,
@@ -19297,7 +19302,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1612",
+        "geosampa_id": "1574",
         "metro_code": null
       },
       "is_interchange": false,
@@ -19361,7 +19366,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1515",
+        "geosampa_id": "1502",
         "metro_code": null
       },
       "is_interchange": true,
@@ -19406,7 +19411,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1608",
+        "geosampa_id": "1570",
         "metro_code": null
       },
       "is_interchange": false,

@@ -2122,7 +2122,7 @@
         "osm": "node/8000500360",
         "gtfs_stop_id": "19044",
         "gtfs_route_id": null,
-        "geosampa_id": "64",
+        "geosampa_id": "58",
         "metro_code": "CPL"
       },
       "is_interchange": true,

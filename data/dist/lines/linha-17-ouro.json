@@ -10,7 +10,7 @@
     },
     "number": {
       "value": "17",
-      "source": "gtfs_sptrans",
+      "source": "geosampa",
       "confidence": "A",
       "alternatives": []
     },
@@ -60,29 +60,10 @@
       ]
     },
     "status": {
-      "value": "partial",
-      "source": "pipeline",
-      "confidence": "E",
-      "alternatives": [
-        {
-          "value": "operational",
-          "source": "gtfs_sptrans",
-          "confidence": "A",
-          "note": null
-        },
-        {
-          "value": "operational",
-          "source": "osm",
-          "confidence": "C",
-          "note": null
-        },
-        {
-          "value": "planned",
-          "source": "geosampa",
-          "confidence": "A",
-          "note": null
-        }
-      ]
+      "value": "operational",
+      "source": "osm",
+      "confidence": "C",
+      "alternatives": []
     },
     "stations": [
       "sao-paulo-morumbi",
@@ -92,10 +73,10 @@
       "panambi",
       "morumbi-claro",
       "chucri-zaidan",
-      "brooklin-paulista",
       "vila-cordeiro",
       "campo-belo",
       "vereador-jose-diniz",
+      "brooklin-paulista",
       "aeroporto-de-congonhas",
       "washington-luis",
       "vila-paulista",
@@ -897,6 +878,12 @@
           "source": "gtfs_sptrans",
           "confidence": "A",
           "note": "traçado alternativo, não usado"
+        },
+        {
+          "value": "7.613 km",
+          "source": "geosampa",
+          "confidence": "A",
+          "note": "traçado alternativo, não usado"
         }
       ]
     },
@@ -904,648 +891,12 @@
       "value": [
         [
           [
-            -46.6408314,
-            -23.64764681
+            -46.71103326,
+            -23.62638982
           ],
           [
-            -46.6409844,
-            -23.64801087
-          ],
-          [
-            -46.6412058,
-            -23.6483972
-          ],
-          [
-            -46.64147184,
-            -23.64870933
-          ],
-          [
-            -46.64173788,
-            -23.64901106
-          ],
-          [
-            -46.64229408,
-            -23.649448
-          ],
-          [
-            -46.64277144,
-            -23.64977183
-          ],
-          [
-            -46.64312928,
-            -23.65016046
-          ],
-          [
-            -46.64349756,
-            -23.65064291
-          ],
-          [
-            -46.6438896,
-            -23.65104357
-          ],
-          [
-            -46.64421144,
-            -23.65142048
-          ],
-          [
-            -46.644507,
-            -23.65189765
-          ],
-          [
-            -46.64469348,
-            -23.65236887
-          ],
-          [
-            -46.644777,
-            -23.65292254
-          ],
-          [
-            -46.64480904,
-            -23.65352335
-          ],
-          [
-            -46.64491848,
-            -23.65394165
-          ],
-          [
-            -46.64509848,
-            -23.65427734
-          ],
-          [
-            -46.64541384,
-            -23.65453075
-          ],
-          [
-            -46.64574828,
-            -23.65464254
-          ],
-          [
-            -46.64614032,
-            -23.65463067
-          ],
-          [
-            -46.6465068,
-            -23.65450701
-          ],
-          [
-            -46.64780568,
-            -23.65373555
-          ],
-          [
-            -46.648179,
-            -23.65361766
-          ],
-          [
-            -46.64866752,
-            -23.65355864
-          ],
-          [
-            -46.64907936,
-            -23.65335848
-          ],
-          [
-            -46.64936196,
-            -23.65309335
-          ],
-          [
-            -46.64953584,
-            -23.65273408
-          ],
-          [
-            -46.64968992,
-            -23.65243961
-          ],
-          [
-            -46.6498764,
-            -23.65211562
-          ],
-          [
-            -46.65012732,
-            -23.65184456
-          ],
-          [
-            -46.65116916,
-            -23.65093755
-          ],
-          [
-            -46.65154212,
-            -23.65053689
-          ],
-          [
-            -46.65188916,
-            -23.65024241
-          ],
-          [
-            -46.65327192,
-            -23.64845161
-          ],
-          [
-            -46.6535196,
-            -23.6480953
-          ],
-          [
-            -46.65396312,
-            -23.64761235
-          ],
-          [
-            -46.65452256,
-            -23.64716452
-          ],
-          [
-            -46.65581208,
-            -23.64606604
-          ],
-          [
-            -46.65605652,
-            -23.64584213
-          ],
-          [
-            -46.65619152,
-            -23.64563008
-          ],
-          [
-            -46.65631356,
-            -23.6453473
-          ],
-          [
-            -46.656423,
-            -23.64507045
-          ],
-          [
-            -46.65671892,
-            -23.64427519
-          ],
-          [
-            -46.65691152,
-            -23.64405721
-          ],
-          [
-            -46.65716892,
-            -23.64392167
-          ],
-          [
-            -46.65752244,
-            -23.64375678
-          ],
-          [
-            -46.65830724,
-            -23.64331504
-          ],
-          [
-            -46.6586028,
-            -23.64313827
-          ],
-          [
-            -46.65887316,
-            -23.64282597
-          ],
-          [
-            -46.65903372,
-            -23.64261392
-          ],
-          [
-            -46.6599276,
-            -23.64122964
-          ],
-          [
-            -46.66014,
-            -23.64085847
-          ],
-          [
-            -46.6601976,
-            -23.64042249
-          ],
-          [
-            -46.66025556,
-            -23.63994545
-          ],
-          [
-            -46.66034556,
-            -23.63967436
-          ],
-          [
-            -46.66051908,
-            -23.63941515
-          ],
-          [
-            -46.66095,
-            -23.6389851
-          ],
-          [
-            -46.66128444,
-            -23.63878491
-          ],
-          [
-            -46.66189536,
-            -23.63844325
-          ],
-          [
-            -46.66289868,
-            -23.63798961
-          ],
-          [
-            -46.6649244,
-            -23.63671116
-          ],
-          [
-            -46.66592088,
-            -23.63598659
-          ],
-          [
-            -46.66833864,
-            -23.6344667
-          ],
-          [
-            -46.66893696,
-            -23.63404834
-          ],
-          [
-            -46.66981788,
-            -23.6332883
-          ],
-          [
-            -46.6703838,
-            -23.63256965
-          ],
-          [
-            -46.67087088,
-            -23.6320939
-          ]
-        ],
-        [
-          [
-            -46.66150152,
-            -23.62665605
-          ],
-          [
-            -46.66149504,
-            -23.62701556
-          ],
-          [
-            -46.661598,
-            -23.62728057
-          ],
-          [
-            -46.66178448,
-            -23.62763991
-          ],
-          [
-            -46.662003,
-            -23.62787573
-          ],
-          [
-            -46.66218948,
-            -23.62805829
-          ],
-          [
-            -46.66245984,
-            -23.62821149
-          ],
-          [
-            -46.66276836,
-            -23.62834704
-          ],
-          [
-            -46.66323132,
-            -23.6284765
-          ],
-          [
-            -46.66725684,
-            -23.62937212
-          ],
-          [
-            -46.66766832,
-            -23.62952532
-          ],
-          [
-            -46.66799016,
-            -23.62975504
-          ],
-          [
-            -46.66839516,
-            -23.63012624
-          ],
-          [
-            -46.66865868,
-            -23.63048558
-          ],
-          [
-            -46.6688646,
-            -23.63095688
-          ],
-          [
-            -46.6689996,
-            -23.63133402
-          ],
-          [
-            -46.66908636,
-            -23.63183269
-          ],
-          [
-            -46.66917312,
-            -23.63210578
-          ],
-          [
-            -46.66934052,
-            -23.63235313
-          ],
-          [
-            -46.669617,
-            -23.63247104
-          ],
-          [
-            -46.66998348,
-            -23.63254162
-          ],
-          [
-            -46.67033736,
-            -23.6324651
-          ],
-          [
-            -46.67061996,
-            -23.6323002
-          ],
-          [
-            -46.67087088,
-            -23.6320939
-          ]
-        ],
-        [
-          [
-            -46.67087088,
-            -23.6320939
-          ],
-          [
-            -46.67328216,
-            -23.6298492
-          ],
-          [
-            -46.6736166,
-            -23.62950751
-          ],
-          [
-            -46.67465196,
-            -23.62830565
-          ],
-          [
-            -46.67527584,
-            -23.62749858
-          ],
-          [
-            -46.67573232,
-            -23.62679161
-          ],
-          [
-            -46.67607972,
-            -23.6262319
-          ],
-          [
-            -46.67688828,
-            -23.62477819
-          ],
-          [
-            -46.6777134,
-            -23.62335761
-          ],
-          [
-            -46.67861196,
-            -23.62222117
-          ],
-          [
-            -46.67940936,
-            -23.62153775
-          ],
-          [
-            -46.6802676,
-            -23.62087478
-          ],
-          [
-            -46.6839522,
-            -23.61810576
-          ],
-          [
-            -46.68456348,
-            -23.61765783
-          ],
-          [
-            -46.685142,
-            -23.61727487
-          ],
-          [
-            -46.68582384,
-            -23.61686834
-          ],
-          [
-            -46.68705828,
-            -23.61624377
-          ],
-          [
-            -46.688364,
-            -23.61564278
-          ],
-          [
-            -46.68972048,
-            -23.61515971
-          ],
-          [
-            -46.69057584,
-            -23.61494762
-          ],
-          [
-            -46.69130268,
-            -23.61481799
-          ],
-          [
-            -46.69201008,
-            -23.61472958
-          ],
-          [
-            -46.69272396,
-            -23.61459401
-          ],
-          [
-            -46.69345692,
-            -23.6144408
-          ],
-          [
-            -46.6959582,
-            -23.61376328
-          ],
-          [
-            -46.69660152,
-            -23.61365129
-          ],
-          [
-            -46.69717356,
-            -23.61359835
-          ],
-          [
-            -46.69784892,
-            -23.61362193
-          ],
-          [
-            -46.69841484,
-            -23.61371033
-          ],
-          [
-            -46.69868484,
-            -23.61381622
-          ],
-          [
-            -46.69889724,
-            -23.61396366
-          ],
-          [
-            -46.69908984,
-            -23.61413453
-          ],
-          [
-            -46.69925076,
-            -23.6143171
-          ],
-          [
-            -46.69936632,
-            -23.61450561
-          ],
-          [
-            -46.69974576,
-            -23.61624377
-          ],
-          [
-            -46.69986816,
-            -23.61676823
-          ],
-          [
-            -46.70010612,
-            -23.61726317
-          ],
-          [
-            -46.70032464,
-            -23.61776387
-          ],
-          [
-            -46.70045964,
-            -23.61813511
-          ],
-          [
-            -46.70053056,
-            -23.61841202
-          ],
-          [
-            -46.70056908,
-            -23.6187008
-          ],
-          [
-            -46.70058816,
-            -23.61906016
-          ],
-          [
-            -46.70067852,
-            -23.61952573
-          ],
-          [
-            -46.7007426,
-            -23.61994991
-          ],
-          [
-            -46.70090352,
-            -23.62042719
-          ],
-          [
-            -46.70111556,
-            -23.62082184
-          ],
-          [
-            -46.70131824,
-            -23.62110764
-          ],
-          [
-            -46.7015562,
-            -23.62140812
-          ],
-          [
-            -46.70179416,
-            -23.62169096
-          ],
-          [
-            -46.7020386,
-            -23.62199721
-          ],
-          [
-            -46.70233416,
-            -23.62225646
-          ],
-          [
-            -46.70273304,
-            -23.62258646
-          ],
-          [
-            -46.703106,
-            -23.62284571
-          ],
-          [
-            -46.70353692,
-            -23.62310496
-          ],
-          [
-            -46.7039934,
-            -23.62332891
-          ],
-          [
-            -46.70457228,
-            -23.62357629
-          ],
-          [
-            -46.70497728,
-            -23.62372356
-          ],
-          [
-            -46.7054532,
-            -23.6238827
-          ],
-          [
-            -46.70623116,
-            -23.62410649
-          ],
-          [
-            -46.7076204,
-            -23.62457204
-          ],
-          [
-            -46.70808336,
-            -23.62472525
-          ],
-          [
-            -46.70854632,
-            -23.62490187
-          ],
-          [
-            -46.70893836,
-            -23.62507866
-          ],
-          [
-            -46.70940132,
-            -23.62530838
-          ],
-          [
-            -46.70976816,
-            -23.62553234
-          ],
-          [
-            -46.7101152,
-            -23.62575612
-          ],
-          [
-            -46.71039816,
-            -23.62596243
-          ],
-          [
-            -46.71080964,
-            -23.62624525
-          ],
-          [
-            -46.71108648,
-            -23.62649856
+            -46.71111816,
+            -23.62648476
           ],
           [
             -46.71171612,
@@ -1637,7 +988,7 @@
           ],
           [
             -46.72275804,
-            -23.62286336
+            -23.62286335
           ],
           [
             -46.72297656,
@@ -1955,6 +1306,260 @@
             -46.72387692,
             -23.58682447
           ]
+        ],
+        [
+          [
+            -46.6408314,
+            -23.64764681
+          ],
+          [
+            -46.6409844,
+            -23.64801088
+          ],
+          [
+            -46.6412058,
+            -23.6483972
+          ],
+          [
+            -46.64147184,
+            -23.64870933
+          ],
+          [
+            -46.64173788,
+            -23.64901106
+          ],
+          [
+            -46.64229408,
+            -23.649448
+          ],
+          [
+            -46.64277144,
+            -23.64977183
+          ],
+          [
+            -46.64312928,
+            -23.65016046
+          ],
+          [
+            -46.64349756,
+            -23.65064291
+          ],
+          [
+            -46.6438896,
+            -23.65104357
+          ],
+          [
+            -46.64421144,
+            -23.65142048
+          ],
+          [
+            -46.644507,
+            -23.65189765
+          ],
+          [
+            -46.64469348,
+            -23.65236887
+          ],
+          [
+            -46.644777,
+            -23.65292254
+          ],
+          [
+            -46.64480904,
+            -23.65352335
+          ],
+          [
+            -46.64491848,
+            -23.65394165
+          ],
+          [
+            -46.64509848,
+            -23.65427734
+          ],
+          [
+            -46.64541384,
+            -23.65453075
+          ],
+          [
+            -46.64574828,
+            -23.65464254
+          ],
+          [
+            -46.64614032,
+            -23.65463067
+          ],
+          [
+            -46.6465068,
+            -23.65450701
+          ],
+          [
+            -46.64780568,
+            -23.65373555
+          ],
+          [
+            -46.648179,
+            -23.65361766
+          ],
+          [
+            -46.64866752,
+            -23.65355864
+          ],
+          [
+            -46.64907936,
+            -23.65335848
+          ],
+          [
+            -46.64936196,
+            -23.65309335
+          ],
+          [
+            -46.64953584,
+            -23.65273408
+          ],
+          [
+            -46.64968992,
+            -23.65243961
+          ],
+          [
+            -46.6498764,
+            -23.65211562
+          ],
+          [
+            -46.65012732,
+            -23.65184456
+          ],
+          [
+            -46.65116916,
+            -23.65093755
+          ],
+          [
+            -46.65154212,
+            -23.65053689
+          ],
+          [
+            -46.65188916,
+            -23.65024241
+          ],
+          [
+            -46.65327192,
+            -23.64845161
+          ],
+          [
+            -46.6535196,
+            -23.6480953
+          ],
+          [
+            -46.65396312,
+            -23.64761235
+          ],
+          [
+            -46.65452256,
+            -23.64716452
+          ],
+          [
+            -46.65581208,
+            -23.64606604
+          ],
+          [
+            -46.65605652,
+            -23.64584213
+          ],
+          [
+            -46.65619152,
+            -23.64563008
+          ],
+          [
+            -46.65631356,
+            -23.6453473
+          ],
+          [
+            -46.656423,
+            -23.64507045
+          ],
+          [
+            -46.65671892,
+            -23.64427519
+          ],
+          [
+            -46.65691152,
+            -23.64405721
+          ],
+          [
+            -46.65716892,
+            -23.64392167
+          ],
+          [
+            -46.65752244,
+            -23.64375678
+          ],
+          [
+            -46.65830724,
+            -23.64331504
+          ],
+          [
+            -46.6586028,
+            -23.64313827
+          ],
+          [
+            -46.65887316,
+            -23.64282597
+          ],
+          [
+            -46.65903372,
+            -23.64261392
+          ],
+          [
+            -46.6599276,
+            -23.64122964
+          ],
+          [
+            -46.66014,
+            -23.64085847
+          ],
+          [
+            -46.6601976,
+            -23.64042249
+          ],
+          [
+            -46.66025556,
+            -23.63994545
+          ],
+          [
+            -46.66034556,
+            -23.63967436
+          ],
+          [
+            -46.66051908,
+            -23.63941515
+          ],
+          [
+            -46.66095,
+            -23.6389851
+          ],
+          [
+            -46.66128444,
+            -23.63878491
+          ],
+          [
+            -46.66189536,
+            -23.63844325
+          ],
+          [
+            -46.66289868,
+            -23.63798961
+          ],
+          [
+            -46.6649244,
+            -23.63671116
+          ],
+          [
+            -46.66592088,
+            -23.63598659
+          ],
+          [
+            -46.66812348,
+            -23.63461516
+          ]
         ]
       ],
       "source": "geosampa",
@@ -1968,7 +1573,7 @@
       "alternatives": []
     },
     "planned_length_km": {
-      "value": 17.515,
+      "value": 10.083,
       "source": "geosampa",
       "confidence": "E",
       "alternatives": []
@@ -2071,7 +1676,7 @@
         "osm": "node/5942913082",
         "gtfs_stop_id": "1211401",
         "gtfs_route_id": null,
-        "geosampa_id": "88",
+        "geosampa_id": "82",
         "metro_code": "MBI"
       },
       "is_interchange": true,
@@ -2093,8 +1698,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.59693921,
-          "lon": -46.72016712
+          "lat": -23.59693907,
+          "lon": -46.72016585
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2118,7 +1723,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1562",
+        "geosampa_id": "1624",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2137,8 +1742,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.6123622,
-          "lon": -46.72092528
+          "lat": -23.61236175,
+          "lon": -46.72092897
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2162,7 +1767,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1561",
+        "geosampa_id": "1625",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2181,8 +1786,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.61959005,
-          "lon": -46.7230608
+          "lat": -23.61959056,
+          "lon": -46.72305927
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2206,7 +1811,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1560",
+        "geosampa_id": "1626",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2232,8 +1837,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.62690705,
-          "lon": -46.71445464
+          "lat": -23.62690622,
+          "lon": -46.71445375
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2267,7 +1872,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1559",
+        "geosampa_id": "1627",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2294,20 +1899,20 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.62184508,
-          "lon": -46.70182209
+          "lat": -23.62242184,
+          "lon": -46.70277898
         },
         "source": "geosampa",
         "confidence": "A",
         "alternatives": [
           {
             "value": {
-              "lat": -23.62187517,
-              "lon": -46.70193744
+              "lat": -23.62184508,
+              "lon": -46.70182209
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "12 m de distância"
+            "note": "117 m de distância"
           },
           {
             "value": {
@@ -2316,7 +1921,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "33 m de distância"
+            "note": "148 m de distância"
           },
           {
             "value": {
@@ -2325,7 +1930,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "34 m de distância"
+            "note": "148 m de distância"
           },
           {
             "value": {
@@ -2334,7 +1939,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "114 m de distância"
+            "note": "12 m de distância"
           },
           {
             "value": {
@@ -2343,7 +1948,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "40 m de distância"
+            "note": "152 m de distância"
           },
           {
             "value": {
@@ -2352,7 +1957,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "120 m de distância"
+            "note": "3 m de distância"
           }
         ]
       },
@@ -2364,14 +1969,7 @@
         "value": "operational",
         "source": "geosampa",
         "confidence": "A",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "alternatives": []
       },
       "code": {
         "value": "MRB",
@@ -2387,7 +1985,7 @@
         "osm": "node/4143521761",
         "gtfs_stop_id": "18910",
         "gtfs_route_id": null,
-        "geosampa_id": "3073",
+        "geosampa_id": "96",
         "metro_code": "MRB"
       },
       "is_interchange": true,
@@ -2416,8 +2014,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.61376328,
-          "lon": -46.6959582
+          "lat": -23.61399168,
+          "lon": -46.69549424
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2429,7 +2027,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "52 m de distância"
+            "note": "1 m de distância"
           },
           {
             "value": {
@@ -2438,7 +2036,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "74 m de distância"
+            "note": "22 m de distância"
           },
           {
             "value": {
@@ -2447,7 +2045,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "75 m de distância"
+            "note": "43 m de distância"
           },
           {
             "value": {
@@ -2456,7 +2054,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "53 m de distância"
+            "note": "1 m de distância"
           }
         ]
       },
@@ -2465,22 +2063,9 @@
       ],
       "status": {
         "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "osm",
-            "confidence": "C",
-            "note": null
-          }
-        ]
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
       },
       "code": {
         "value": "CZD",
@@ -2501,110 +2086,8 @@
         "osm": "way/1494656556",
         "gtfs_stop_id": "3407224",
         "gtfs_route_id": null,
-        "geosampa_id": "1510",
+        "geosampa_id": "97",
         "metro_code": "CZD"
-      },
-      "is_interchange": false,
-      "observed_by": [
-        "geosampa",
-        "gtfs_sptrans",
-        "osm",
-        "wikidata"
-      ]
-    },
-    {
-      "id": "brooklin-paulista",
-      "slug": "brooklin-paulista",
-      "name": {
-        "value": "Brooklin Paulista",
-        "source": "osm",
-        "confidence": "C",
-        "alternatives": []
-      },
-      "coordinates": {
-        "value": {
-          "lat": -23.62950751,
-          "lon": -46.6736166
-        },
-        "source": "geosampa",
-        "confidence": "A",
-        "alternatives": [
-          {
-            "value": {
-              "lat": -23.6295541,
-              "lon": -46.6735826
-            },
-            "source": "osm",
-            "confidence": "C",
-            "note": "6 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.629444,
-              "lon": -46.673611
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "7 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.629637,
-              "lon": -46.673561
-            },
-            "source": "gtfs_sptrans",
-            "confidence": "A",
-            "note": "15 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.629594,
-              "lon": -46.673505
-            },
-            "source": "gtfs_sptrans",
-            "confidence": "A",
-            "note": "15 m de distância"
-          }
-        ]
-      },
-      "lines": [
-        "linha-17"
-      ],
-      "status": {
-        "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "osm",
-            "confidence": "C",
-            "note": null
-          }
-        ]
-      },
-      "code": {
-        "value": "BPA",
-        "source": "wikidata",
-        "confidence": "C",
-        "alternatives": []
-      },
-      "accessibility": null,
-      "opened": null,
-      "address": null,
-      "external_ids": {
-        "wikidata": "Q18475266",
-        "osm": "way/1494475327",
-        "gtfs_stop_id": "1506221",
-        "gtfs_route_id": null,
-        "geosampa_id": "1506",
-        "metro_code": "BPA"
       },
       "is_interchange": false,
       "observed_by": [
@@ -2625,8 +2108,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.61542393,
-          "lon": -46.68897816
+          "lat": -23.61557724,
+          "lon": -46.68858651
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2638,7 +2121,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "42 m de distância"
+            "note": "1 m de distância"
           },
           {
             "value": {
@@ -2647,7 +2130,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "40 m de distância"
+            "note": "3 m de distância"
           },
           {
             "value": {
@@ -2656,7 +2139,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "46 m de distância"
+            "note": "2 m de distância"
           }
         ]
       },
@@ -2665,22 +2148,9 @@
       ],
       "status": {
         "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "osm",
-            "confidence": "C",
-            "note": null
-          }
-        ]
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
       },
       "code": {
         "value": "VCD",
@@ -2696,7 +2166,7 @@
         "osm": "way/506475778",
         "gtfs_stop_id": "3407225",
         "gtfs_route_id": null,
-        "geosampa_id": "1509",
+        "geosampa_id": "98",
         "metro_code": "VCD"
       },
       "is_interchange": false,
@@ -2726,12 +2196,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.61890843,
-              "lon": -46.68288768
+              "lat": -23.61857385,
+              "lon": -46.68338101
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "58 m de distância"
+            "note": "117 m de distância"
           },
           {
             "value": {
@@ -2779,14 +2249,7 @@
         "value": "operational",
         "source": "geosampa",
         "confidence": "A",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "alternatives": []
       },
       "code": {
         "value": "CPB",
@@ -2812,7 +2275,7 @@
         "osm": "way/698759069",
         "gtfs_stop_id": "3407190",
         "gtfs_route_id": null,
-        "geosampa_id": "89",
+        "geosampa_id": "83",
         "metro_code": "CPB"
       },
       "is_interchange": true,
@@ -2841,8 +2304,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.6219258,
-          "lon": -46.6789536
+          "lat": -23.62206388,
+          "lon": -46.67886182
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2854,7 +2317,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "16 m de distância"
+            "note": "2 m de distância"
           },
           {
             "value": {
@@ -2863,7 +2326,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "48 m de distância"
+            "note": "31 m de distância"
           },
           {
             "value": {
@@ -2872,7 +2335,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "21 m de distância"
+            "note": "3 m de distância"
           }
         ]
       },
@@ -2881,22 +2344,9 @@
       ],
       "status": {
         "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "osm",
-            "confidence": "C",
-            "note": null
-          }
-        ]
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
       },
       "code": {
         "value": "VJD",
@@ -2917,8 +2367,97 @@
         "osm": "way/671909899",
         "gtfs_stop_id": "1506220",
         "gtfs_route_id": null,
-        "geosampa_id": "1507",
+        "geosampa_id": "100",
         "metro_code": "VJD"
+      },
+      "is_interchange": false,
+      "observed_by": [
+        "geosampa",
+        "gtfs_sptrans",
+        "osm",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "brooklin-paulista",
+      "slug": "brooklin-paulista",
+      "name": {
+        "value": "Brooklin Paulista",
+        "source": "osm",
+        "confidence": "C",
+        "alternatives": []
+      },
+      "coordinates": {
+        "value": {
+          "lat": -23.62955635,
+          "lon": -46.67357071
+        },
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": [
+          {
+            "value": {
+              "lat": -23.6295541,
+              "lon": -46.6735826
+            },
+            "source": "osm",
+            "confidence": "C",
+            "note": "1 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.629444,
+              "lon": -46.673611
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "13 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.629637,
+              "lon": -46.673561
+            },
+            "source": "gtfs_sptrans",
+            "confidence": "A",
+            "note": "9 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.629594,
+              "lon": -46.673505
+            },
+            "source": "gtfs_sptrans",
+            "confidence": "A",
+            "note": "8 m de distância"
+          }
+        ]
+      },
+      "lines": [
+        "linha-17"
+      ],
+      "status": {
+        "value": "operational",
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
+      },
+      "code": {
+        "value": "BPA",
+        "source": "wikidata",
+        "confidence": "C",
+        "alternatives": []
+      },
+      "accessibility": null,
+      "opened": null,
+      "address": null,
+      "external_ids": {
+        "wikidata": "Q18475266",
+        "osm": "way/1494475327",
+        "gtfs_stop_id": "1506221",
+        "gtfs_route_id": null,
+        "geosampa_id": "101",
+        "metro_code": "BPA"
       },
       "is_interchange": false,
       "observed_by": [
@@ -2946,8 +2485,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.62665605,
-          "lon": -46.66150152
+          "lat": -23.62707408,
+          "lon": -46.66190603
         },
         "source": "geosampa",
         "confidence": "A",
@@ -2959,7 +2498,7 @@
             },
             "source": "osm",
             "confidence": "C",
-            "note": "56 m de distância"
+            "note": "8 m de distância"
           },
           {
             "value": {
@@ -2968,7 +2507,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "42 m de distância"
+            "note": "20 m de distância"
           },
           {
             "value": {
@@ -2977,7 +2516,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "48 m de distância"
+            "note": "17 m de distância"
           }
         ]
       },
@@ -2986,22 +2525,9 @@
       ],
       "status": {
         "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "osm",
-            "confidence": "C",
-            "note": null
-          }
-        ]
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
       },
       "code": {
         "value": "CGN",
@@ -3027,7 +2553,7 @@
         "osm": "way/698751459",
         "gtfs_stop_id": "1506222",
         "gtfs_route_id": null,
-        "geosampa_id": "1512",
+        "geosampa_id": "103",
         "metro_code": "CGN"
       },
       "is_interchange": false,
@@ -3049,8 +2575,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.63426568,
-          "lon": -46.66862628
+          "lat": -23.63446086,
+          "lon": -46.66836508
         },
         "source": "geosampa",
         "confidence": "A",
@@ -3062,7 +2588,7 @@
             },
             "source": "wikidata",
             "confidence": "C",
-            "note": "59 m de distância"
+            "note": "29 m de distância"
           },
           {
             "value": {
@@ -3071,7 +2597,7 @@
             },
             "source": "gtfs_sptrans",
             "confidence": "A",
-            "note": "37 m de distância"
+            "note": "3 m de distância"
           }
         ]
       },
@@ -3080,22 +2606,9 @@
       ],
       "status": {
         "value": "operational",
-        "source": "pipeline",
-        "confidence": "E",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "ainda projetada nesta fonte"
-          },
-          {
-            "value": "operational",
-            "source": "gtfs_sptrans",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
       },
       "code": {
         "value": "JDA",
@@ -3111,7 +2624,7 @@
         "osm": null,
         "gtfs_stop_id": "1506223",
         "gtfs_route_id": null,
-        "geosampa_id": "1505",
+        "geosampa_id": "102",
         "metro_code": "JDA"
       },
       "is_interchange": false,
@@ -3132,8 +2645,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.6382988,
-          "lon": -46.66223268
+          "lat": -23.6382923,
+          "lon": -46.66222922
         },
         "source": "geosampa",
         "confidence": "A",
@@ -3157,7 +2670,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1558",
+        "geosampa_id": "1628",
         "metro_code": null
       },
       "is_interchange": false,
@@ -3176,8 +2689,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.64380245,
-          "lon": -46.65743748
+          "lat": -23.64379764,
+          "lon": -46.65743483
         },
         "source": "geosampa",
         "confidence": "A",
@@ -3201,7 +2714,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1557",
+        "geosampa_id": "1629",
         "metro_code": null
       },
       "is_interchange": false,
@@ -3220,8 +2733,8 @@
       },
       "coordinates": {
         "value": {
-          "lat": -23.650265,
-          "lon": -46.65185676
+          "lat": -23.65026765,
+          "lon": -46.65185941
         },
         "source": "geosampa",
         "confidence": "A",
@@ -3245,7 +2758,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1556",
+        "geosampa_id": "1630",
         "metro_code": null
       },
       "is_interchange": false,
@@ -3289,7 +2802,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1555",
+        "geosampa_id": "1631",
         "metro_code": null
       },
       "is_interchange": false,
@@ -3335,12 +2848,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.64765489,
+              "lat": -23.64764681,
               "lon": -46.6408314
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "131 m de distância"
+            "note": "130 m de distância"
           },
           {
             "value": {

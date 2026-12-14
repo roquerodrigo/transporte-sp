@@ -1943,12 +1943,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.58259643,
-              "lon": -46.59685128
+              "lat": -23.58224631,
+              "lon": -46.59741199
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "23 m de distância"
+            "note": "82 m de distância"
           },
           {
             "value": {
@@ -2078,7 +2078,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1546",
+        "geosampa_id": "1531",
         "metro_code": null
       },
       "is_interchange": true,
@@ -2122,7 +2122,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1545",
+        "geosampa_id": "1530",
         "metro_code": null
       },
       "is_interchange": false,
@@ -2431,7 +2431,7 @@
         "osm": "way/494225775",
         "gtfs_stop_id": "9206548",
         "gtfs_route_id": null,
-        "geosampa_id": "75",
+        "geosampa_id": "69",
         "metro_code": "HSP"
       },
       "is_interchange": false,
@@ -2507,7 +2507,7 @@
         "osm": null,
         "gtfs_stop_id": "5306695",
         "gtfs_route_id": null,
-        "geosampa_id": "78",
+        "geosampa_id": "72",
         "metro_code": "SER"
       },
       "is_interchange": false,
@@ -2599,7 +2599,7 @@
         "osm": null,
         "gtfs_stop_id": "5306694",
         "gtfs_route_id": null,
-        "geosampa_id": "74",
+        "geosampa_id": "68",
         "metro_code": "MOE"
       },
       "is_interchange": true,
@@ -2674,7 +2674,7 @@
         "osm": null,
         "gtfs_stop_id": "5306691",
         "gtfs_route_id": null,
-        "geosampa_id": "73",
+        "geosampa_id": "67",
         "metro_code": "ECT"
       },
       "is_interchange": false,
@@ -2703,12 +2703,12 @@
         "alternatives": [
           {
             "value": {
-              "lat": -23.61890843,
-              "lon": -46.68288768
+              "lat": -23.61857385,
+              "lon": -46.68338101
             },
             "source": "geosampa",
             "confidence": "A",
-            "note": "58 m de distância"
+            "note": "117 m de distância"
           },
           {
             "value": {
@@ -2756,14 +2756,7 @@
         "value": "operational",
         "source": "geosampa",
         "confidence": "A",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
+        "alternatives": []
       },
       "code": {
         "value": "CPB",
@@ -2789,7 +2782,7 @@
         "osm": "way/698759069",
         "gtfs_stop_id": "3407190",
         "gtfs_route_id": null,
-        "geosampa_id": "89",
+        "geosampa_id": "83",
         "metro_code": "CPB"
       },
       "is_interchange": true,
@@ -2879,7 +2872,7 @@
         "osm": "node/5109495595",
         "gtfs_stop_id": "7206945",
         "gtfs_route_id": null,
-        "geosampa_id": "72",
+        "geosampa_id": "66",
         "metro_code": "BCB"
       },
       "is_interchange": false,
@@ -2969,7 +2962,7 @@
         "osm": "node/5109495596",
         "gtfs_stop_id": "7206944",
         "gtfs_route_id": null,
-        "geosampa_id": "71",
+        "geosampa_id": "65",
         "metro_code": "BGT"
       },
       "is_interchange": false,
@@ -3059,7 +3052,7 @@
         "osm": "node/5109491581",
         "gtfs_stop_id": "7206943",
         "gtfs_route_id": null,
-        "geosampa_id": "70",
+        "geosampa_id": "64",
         "metro_code": "ABA"
       },
       "is_interchange": false,
@@ -3156,7 +3149,7 @@
         "osm": "node/4924414397",
         "gtfs_stop_id": "7206877",
         "gtfs_route_id": null,
-        "geosampa_id": "69",
+        "geosampa_id": "63",
         "metro_code": "ADP"
       },
       "is_interchange": false,
@@ -3241,7 +3234,7 @@
         "osm": "node/4438460892",
         "gtfs_stop_id": "19040",
         "gtfs_route_id": null,
-        "geosampa_id": "68",
+        "geosampa_id": "62",
         "metro_code": "LTR"
       },
       "is_interchange": false,
@@ -3368,7 +3361,7 @@
         "osm": "way/1396243234",
         "gtfs_stop_id": "18906",
         "gtfs_route_id": null,
-        "geosampa_id": "67",
+        "geosampa_id": "61",
         "metro_code": "STA"
       },
       "is_interchange": true,
@@ -3453,7 +3446,7 @@
         "osm": "way/327764346",
         "gtfs_stop_id": "19042",
         "gtfs_route_id": null,
-        "geosampa_id": "66",
+        "geosampa_id": "60",
         "metro_code": "GGR"
       },
       "is_interchange": false,
@@ -3538,7 +3531,7 @@
         "osm": "node/4170379232",
         "gtfs_stop_id": "19043",
         "gtfs_route_id": null,
-        "geosampa_id": "65",
+        "geosampa_id": "59",
         "metro_code": "VBE"
       },
       "is_interchange": false,
@@ -3640,7 +3633,7 @@
         "osm": "node/8000500360",
         "gtfs_stop_id": "19044",
         "gtfs_route_id": null,
-        "geosampa_id": "64",
+        "geosampa_id": "58",
         "metro_code": "CPL"
       },
       "is_interchange": true,
@@ -3725,7 +3718,7 @@
         "osm": "node/5368613746",
         "gtfs_stop_id": "19045",
         "gtfs_route_id": null,
-        "geosampa_id": "63",
+        "geosampa_id": "57",
         "metro_code": "CPR"
       },
       "is_interchange": false,
@@ -3772,7 +3765,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1547",
+        "geosampa_id": "1532",
         "metro_code": null
       },
       "is_interchange": false,
@@ -3826,7 +3819,7 @@
         "osm": null,
         "gtfs_stop_id": null,
         "gtfs_route_id": null,
-        "geosampa_id": "1548",
+        "geosampa_id": "1533",
         "metro_code": null
       },
       "is_interchange": false,

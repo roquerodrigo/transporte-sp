@@ -53,7 +53,6 @@
       "alternatives": []
     },
     "stations": [
-      "morumbi-claro",
       "vila-olimpia",
       "cidade-jardim",
       "cidade-universitaria",
@@ -64,6 +63,7 @@
       "pinheiros",
       "hebraica-reboucas",
       "berrini-casas-bahia",
+      "morumbi-claro",
       "granja-julieta",
       "joao-dias",
       "santo-amaro",
@@ -3256,128 +3256,6 @@
   },
   "stations": [
     {
-      "id": "morumbi-claro",
-      "slug": "morumbi-claro",
-      "name": {
-        "value": "Morumbi - Claro",
-        "source": "osm",
-        "confidence": "C",
-        "alternatives": [
-          {
-            "value": "Morumbi",
-            "source": "wikidata",
-            "confidence": "C",
-            "note": null
-          }
-        ]
-      },
-      "coordinates": {
-        "value": {
-          "lat": -23.62184508,
-          "lon": -46.70182209
-        },
-        "source": "geosampa",
-        "confidence": "A",
-        "alternatives": [
-          {
-            "value": {
-              "lat": -23.62187517,
-              "lon": -46.70193744
-            },
-            "source": "geosampa",
-            "confidence": "A",
-            "note": "12 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.6215931,
-              "lon": -46.7016426
-            },
-            "source": "osm",
-            "confidence": "C",
-            "note": "33 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.621593,
-              "lon": -46.701642
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "34 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.622486,
-              "lon": -46.70269
-            },
-            "source": "wikidata",
-            "confidence": "C",
-            "note": "114 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.621519,
-              "lon": -46.701657
-            },
-            "source": "gtfs_sptrans",
-            "confidence": "A",
-            "note": "40 m de distância"
-          },
-          {
-            "value": {
-              "lat": -23.622447,
-              "lon": -46.702799
-            },
-            "source": "gtfs_sptrans",
-            "confidence": "A",
-            "note": "120 m de distância"
-          }
-        ]
-      },
-      "lines": [
-        "linha-9",
-        "linha-17"
-      ],
-      "status": {
-        "value": "operational",
-        "source": "geosampa",
-        "confidence": "A",
-        "alternatives": [
-          {
-            "value": "planned",
-            "source": "geosampa",
-            "confidence": "A",
-            "note": null
-          }
-        ]
-      },
-      "code": {
-        "value": "MRB",
-        "source": "wikidata",
-        "confidence": "C",
-        "alternatives": []
-      },
-      "accessibility": null,
-      "opened": null,
-      "address": null,
-      "external_ids": {
-        "wikidata": "Q10275996",
-        "osm": "node/4143521761",
-        "gtfs_stop_id": "18910",
-        "gtfs_route_id": null,
-        "geosampa_id": "3073",
-        "metro_code": "MRB"
-      },
-      "is_interchange": true,
-      "observed_by": [
-        "geosampa",
-        "gtfs_sptrans",
-        "osm",
-        "wikidata"
-      ]
-    },
-    {
       "id": "vila-olimpia",
       "slug": "vila-olimpia",
       "name": {
@@ -4106,7 +3984,7 @@
         "osm": "node/4143229056",
         "gtfs_stop_id": "18966",
         "gtfs_route_id": null,
-        "geosampa_id": "83",
+        "geosampa_id": "77",
         "metro_code": "PIN"
       },
       "is_interchange": true,
@@ -4299,6 +4177,121 @@
         "metro_code": null
       },
       "is_interchange": false,
+      "observed_by": [
+        "geosampa",
+        "gtfs_sptrans",
+        "osm",
+        "wikidata"
+      ]
+    },
+    {
+      "id": "morumbi-claro",
+      "slug": "morumbi-claro",
+      "name": {
+        "value": "Morumbi - Claro",
+        "source": "osm",
+        "confidence": "C",
+        "alternatives": [
+          {
+            "value": "Morumbi",
+            "source": "wikidata",
+            "confidence": "C",
+            "note": null
+          }
+        ]
+      },
+      "coordinates": {
+        "value": {
+          "lat": -23.62242184,
+          "lon": -46.70277898
+        },
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": [
+          {
+            "value": {
+              "lat": -23.62184508,
+              "lon": -46.70182209
+            },
+            "source": "geosampa",
+            "confidence": "A",
+            "note": "117 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.6215931,
+              "lon": -46.7016426
+            },
+            "source": "osm",
+            "confidence": "C",
+            "note": "148 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.621593,
+              "lon": -46.701642
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "148 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.622486,
+              "lon": -46.70269
+            },
+            "source": "wikidata",
+            "confidence": "C",
+            "note": "12 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.621519,
+              "lon": -46.701657
+            },
+            "source": "gtfs_sptrans",
+            "confidence": "A",
+            "note": "152 m de distância"
+          },
+          {
+            "value": {
+              "lat": -23.622447,
+              "lon": -46.702799
+            },
+            "source": "gtfs_sptrans",
+            "confidence": "A",
+            "note": "3 m de distância"
+          }
+        ]
+      },
+      "lines": [
+        "linha-9",
+        "linha-17"
+      ],
+      "status": {
+        "value": "operational",
+        "source": "geosampa",
+        "confidence": "A",
+        "alternatives": []
+      },
+      "code": {
+        "value": "MRB",
+        "source": "wikidata",
+        "confidence": "C",
+        "alternatives": []
+      },
+      "accessibility": null,
+      "opened": null,
+      "address": null,
+      "external_ids": {
+        "wikidata": "Q10275996",
+        "osm": "node/4143521761",
+        "gtfs_stop_id": "18910",
+        "gtfs_route_id": null,
+        "geosampa_id": "96",
+        "metro_code": "MRB"
+      },
+      "is_interchange": true,
       "observed_by": [
         "geosampa",
         "gtfs_sptrans",
@@ -4597,7 +4590,7 @@
         "osm": "way/1396243234",
         "gtfs_stop_id": "18906",
         "gtfs_route_id": null,
-        "geosampa_id": "67",
+        "geosampa_id": "61",
         "metro_code": "STA"
       },
       "is_interchange": true,

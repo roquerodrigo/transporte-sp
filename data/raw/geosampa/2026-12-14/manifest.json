@@ -1,0 +1,65 @@
+{
+  "corredor_onibus.geojson": {
+    "bytes": 97305,
+    "fetched_at": "2026-12-14T23:34:39+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "e4b38992304a9760c385f8a21b460b7470cc603aeed91334b4457628bcbd8448",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "estacao_metro.geojson": {
+    "bytes": 48379,
+    "fetched_at": "2026-12-14T23:34:34+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "0bc65e1a27bb39e9ebe107246fa8fded9c5753e4bd6010c836a3e4cfc123d6ad",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "estacao_metro_projetada.geojson": {
+    "bytes": 39439,
+    "fetched_at": "2026-12-14T23:34:35+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "948f5a3f1217a12a26302f79615e946d34698551cb71e9d5d5373a180e96b66b",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "estacao_trem.geojson": {
+    "bytes": 51944,
+    "fetched_at": "2026-12-14T23:34:34+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "2929b4ec229ef4780028d50d1affbeaf7edb1d66a832deb5d2a1c6baf79d9fbf",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "estacao_trem_projetada.geojson": {
+    "bytes": 18884,
+    "fetched_at": "2026-12-14T23:34:35+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "ba61f376f632b7ccef7a732d40c81516db537d751bf0990cfa5ba402567989e5",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "linha_metro.geojson": {
+    "bytes": 81931,
+    "fetched_at": "2026-12-14T23:34:37+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "dd412854efd0be3a07172dccc39b742913a52ef09c808bf676498921ddbe66c0",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "linha_metro_projetada.geojson": {
+    "bytes": 236151,
+    "fetched_at": "2026-12-14T23:34:39+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "bb913291351ed373010d4dd933e02d5aefc65905d089eefe657260754bd441ae",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "linha_trem.geojson": {
+    "bytes": 702676,
+    "fetched_at": "2026-12-14T23:34:38+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "97cc51374a38b8edd95520359c81efd0cc1fa492c4a9195611c9e4f70dd94d6b",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  },
+  "linha_trem_projetada.geojson": {
+    "bytes": 27131,
+    "fetched_at": "2026-12-14T23:34:39+00:00",
+    "licence": "CC-BY-SA-4.0",
+    "sha256": "e6a4ea651dd0c8ee3189086426bfe47b04da1f55912a7d56ea308ce6b532bd6e",
+    "url": "http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs"
+  }
+}

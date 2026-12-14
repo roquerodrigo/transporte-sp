@@ -781,6 +781,86 @@
     ]
   },
   {
+    "id": "estacao-do-trem-turistico-paranapiacaba-expresso-turistico",
+    "slug": "estacao-do-trem-turistico-paranapiacaba-expresso-turistico",
+    "name": {
+      "value": "Estação do Trem Turístico;Paranapiacaba (Expresso Turístico)",
+      "source": "osm",
+      "confidence": "C",
+      "alternatives": [
+        {
+          "value": "Paranapiacaba",
+          "source": "wikidata",
+          "confidence": "C",
+          "note": null
+        },
+        {
+          "value": "Turística Paranapiacaba",
+          "source": "wikidata",
+          "confidence": "C",
+          "note": null
+        }
+      ]
+    },
+    "coordinates": {
+      "value": {
+        "lat": -23.776683,
+        "lon": -46.3021877
+      },
+      "source": "osm",
+      "confidence": "C",
+      "alternatives": [
+        {
+          "value": {
+            "lat": -23.7770189,
+            "lon": -46.3031733
+          },
+          "source": "wikidata",
+          "confidence": "C",
+          "note": "107 m de distância"
+        },
+        {
+          "value": {
+            "lat": -23.776666666,
+            "lon": -46.302222222
+          },
+          "source": "wikidata",
+          "confidence": "C",
+          "note": "4 m de distância"
+        }
+      ]
+    },
+    "lines": [],
+    "status": {
+      "value": "operational",
+      "source": "osm",
+      "confidence": "C",
+      "alternatives": []
+    },
+    "code": {
+      "value": "SP-2654",
+      "source": "wikidata",
+      "confidence": "C",
+      "alternatives": []
+    },
+    "accessibility": null,
+    "opened": null,
+    "address": null,
+    "external_ids": {
+      "wikidata": "Q48646471",
+      "osm": "way/170282258",
+      "gtfs_stop_id": null,
+      "gtfs_route_id": null,
+      "geosampa_id": null,
+      "metro_code": "SP-2654"
+    },
+    "is_interchange": false,
+    "observed_by": [
+      "osm",
+      "wikidata"
+    ]
+  },
+  {
     "id": "estacao-eugenio-de-melo",
     "slug": "estacao-eugenio-de-melo",
     "name": {
@@ -1660,86 +1740,6 @@
     },
     "is_interchange": false,
     "observed_by": [
-      "wikidata"
-    ]
-  },
-  {
-    "id": "paranapiacaba-expresso-turistico",
-    "slug": "paranapiacaba-expresso-turistico",
-    "name": {
-      "value": "Paranapiacaba (Expresso Turístico)",
-      "source": "osm",
-      "confidence": "C",
-      "alternatives": [
-        {
-          "value": "Paranapiacaba",
-          "source": "wikidata",
-          "confidence": "C",
-          "note": null
-        },
-        {
-          "value": "Turística Paranapiacaba",
-          "source": "wikidata",
-          "confidence": "C",
-          "note": null
-        }
-      ]
-    },
-    "coordinates": {
-      "value": {
-        "lat": -23.7766696,
-        "lon": -46.3021665
-      },
-      "source": "osm",
-      "confidence": "C",
-      "alternatives": [
-        {
-          "value": {
-            "lat": -23.7770189,
-            "lon": -46.3031733
-          },
-          "source": "wikidata",
-          "confidence": "C",
-          "note": "110 m de distância"
-        },
-        {
-          "value": {
-            "lat": -23.776666666,
-            "lon": -46.302222222
-          },
-          "source": "wikidata",
-          "confidence": "C",
-          "note": "6 m de distância"
-        }
-      ]
-    },
-    "lines": [],
-    "status": {
-      "value": "operational",
-      "source": "osm",
-      "confidence": "C",
-      "alternatives": []
-    },
-    "code": {
-      "value": "SP-2654",
-      "source": "wikidata",
-      "confidence": "C",
-      "alternatives": []
-    },
-    "accessibility": null,
-    "opened": null,
-    "address": null,
-    "external_ids": {
-      "wikidata": "Q48646471",
-      "osm": "node/1814352342",
-      "gtfs_stop_id": null,
-      "gtfs_route_id": null,
-      "geosampa_id": null,
-      "metro_code": "SP-2654"
-    },
-    "is_interchange": false,
-    "observed_by": [
-      "osm",
       "wikidata"
     ]
   },

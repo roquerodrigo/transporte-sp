@@ -1509,12 +1509,12 @@
           },
           {
             "value": {
-              "lat": -23.5477693,
-              "lon": -46.6393237
+              "lat": -23.547744,
+              "lon": -46.6393458
             },
             "source": "osm",
             "confidence": "C",
-            "note": "49 m de distância"
+            "note": "52 m de distância"
           },
           {
             "value": {

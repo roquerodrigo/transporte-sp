@@ -1,0 +1,16 @@
+{
+  "routes.json": {
+    "bytes": 1130423,
+    "fetched_at": "2026-12-28T14:53:59+00:00",
+    "licence": "ODbL-1.0",
+    "sha256": "3b00e05eaf785dd99638bf616a8525a3809f1d2a1ac9f2fa6549cf7e42a9cf3f",
+    "url": "https://overpass-api.de/api/interpreter"
+  },
+  "stations.json": {
+    "bytes": 127990,
+    "fetched_at": "2026-12-28T14:53:59+00:00",
+    "licence": "ODbL-1.0",
+    "sha256": "722cf294faccb9f3e70a914b47a3034cdc45d19fbf9c34e6a7d6e4e92554bd6f",
+    "url": "https://overpass-api.de/api/interpreter"
+  }
+}
